@@ -29,7 +29,7 @@ HerVenture helps aspiring and early-stage women entrepreneurs move from an initi
 Government scheme eligibility, subsidy amounts, and deadlines are indicative only and should be verified on official portals before applying.
 
 ## Author
-- **Name:** गविता मिश्रा
+- **Name:** garvita mishra
 - **Program:** Electronics & Telecommunication Engineering, KDK College of Engineering, Nagpur (Roll No. 170)
 ```[cite: 8, 31]
 
