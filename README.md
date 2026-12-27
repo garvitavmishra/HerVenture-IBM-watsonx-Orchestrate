@@ -33,7 +33,5 @@ Government scheme eligibility, subsidy amounts, and deadlines are indicative onl
 - **Program:** Electronics & Telecommunication Engineering, KDK College of Engineering, Nagpur (Roll No. 170)
 ```[cite: 8, 31]
 
-### Quick edit before commit
-* Agar aapke repo mein files root mein hi hain (jaise template mein bola gaya hai), toh **Repository Contents** bullet list ko apne actual filenames se match kar lena[cite: 31].
-* Commit karne ke baad ek baar incognito tab mein repo khol kar check kar lena ki formatting aur PPT/PDF links sahi dikh rahe hain[cite: 31].
+
 
